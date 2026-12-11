@@ -4,6 +4,7 @@
 
 Source: https://github.com/jamesplotts/quicktab
 Download: https://github.com/jamesplotts/quicktab/releases
+
 A Railroader 0.6 mod. Right-click a car and open its window straight on the tab you want, instead of the Car tab:
 
 | Car | Menu item | Opens on |
