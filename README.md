@@ -1,5 +1,7 @@
 # Quick Tab
 
+**Download:** [railroadermods.com/mod/quicktab](https://railroadermods.com/mod/quicktab) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
+
 Source: https://github.com/jamesplotts/quicktab
 Download: https://github.com/jamesplotts/quicktab/releases
 Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=quicktab
